@@ -345,7 +345,7 @@ module Rewritten_tydecl = struct
     }
 end
 
-let rewrite_tydecls (tydecls : type_declaration list) ~loc
+let rewrite_tydecls (tydecls : type_declaration list) ~loc:_
   : (Rewritten_tydecl.t list, _) Result.t
   =
   let open Result.Let_syntax in
